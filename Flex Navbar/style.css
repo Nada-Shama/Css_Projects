@@ -1,0 +1,40 @@
+.nav{
+    background-color: rgb(64, 64, 64);
+    display: flex;
+    justify-content:space-between;
+    padding-left: 20px;
+}
+
+.nav-title{
+    color: white;
+    font-family:monospace;
+    width: 600px;
+}
+
+
+.nav-links{
+    display: flex;
+    list-style-type: none;
+    padding: 5px;
+    gap:10px;
+    
+}
+
+a{
+    font-family:monospace;
+    color: white;
+    text-decoration: none;
+   
+
+}
+.btn{
+   
+    text-align: center;
+    color: #ffffff;
+    padding: 2px;
+    background-color: #76caf4;
+    border: 2px solid #000000;
+    font-size: 15px;
+    box-shadow: 5px 5px 0px #010101;
+    margin-right: 10px;
+}

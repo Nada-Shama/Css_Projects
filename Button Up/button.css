@@ -1,0 +1,41 @@
+
+    
+           
+            #search {
+                border: 1px solid #1588a1;
+                color: #1588a1;
+                border-radius: 30px; 
+                width : 150px;
+                height: 30px;
+                margin: 50px 50px 10px 50px;
+                font-size: 16px;
+            }
+
+            #add{
+                background-color: rgb(22, 246, 198);
+                color: #f1f4f7;
+                width: 40px;
+                height: 40px;
+                margin: 10px 50px 10px 50px;
+                border-radius: 50%;
+                border:0px;
+                font-size: 16px;
+
+
+            }
+    
+            #create_acount {
+                text-align: center;
+                color: #ffffff;
+                padding: 8px;
+                background-color: #1e78ef;
+                border: 2px solid #000000;
+                margin: 10px 50px 20px 50px;
+                font-size: 20px;
+                box-shadow: 5px 5px 0px #010101;
+                
+            }
+    
+           
+    
+            
